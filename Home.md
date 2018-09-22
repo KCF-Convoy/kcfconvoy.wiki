@@ -2,4 +2,4 @@
 The things to explain in this wiki are as follows:
 - Installation method
 - Using the Docker environment
-- Basic usage of kcfconvoy
+- Basic usage of KCF-Convoy
