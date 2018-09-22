@@ -24,6 +24,7 @@ $ git pull git@github.com:KCF-Convoy/kcfconvoy.git
 $ cd kcfconvoy
 $ conda env create --name kcfconvoy --file conda-env.yml
 $ conda activate kcfconvoy
+$ pip install kcfconvoy
 (kcfconvoy) $ python
 >> import kcfconvoy
 ```
