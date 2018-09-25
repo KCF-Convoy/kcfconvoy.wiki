@@ -65,7 +65,7 @@ $ docker run -it -p 8888:8888 --name kcfconvoy kcfconvoy:latest bash
 $ git pull git@github.com:KCF-Convoy/kcfconvoy.git
 $ cd kcfconvoy
 $ docker-compose -f docker-compose.dev.yml up -d --build
-$ docker-compose exec kcfconvoy bash
+$ docker-compose -f docker-compose.dev.yml exec kcfconvoy bash
 ```
 
 ## Jupyter notebook
