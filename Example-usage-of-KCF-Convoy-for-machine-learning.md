@@ -1,4 +1,4 @@
-# Example usage of KCF-convoy for machine learning
+# Example usage of KCF-Convoy for machine learning
 
 - Importing existing libraries. The sklearn.ensemble library may show a future warning.
 
